@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4i0022/krp/v1/juan/3
+seq: 3
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 題庚溪詩話後序詩話為南渡陳巖肖子象作子象吾郡金華人父德固當靖康時為汴京守備官嘗獻制敵䇿朝廷弗能用俄都城陷率衆赴敵死之子象以任子中詞科仕至兵部侍郎見吳正傳敬鄉録近詩話彚刻百川學海中不題作者姓氏余參訂本書前後得之喜甚綴詩藪尚未知其郡人也昨閲吳公所録始悉其家世履歷因亟識之詩話最盛於宋當未南渡日不啻數十家而知詩者曽弗一二至南渡末而劉㑹孟嚴羽卿出遂以談藝雄古今此書成於紹興適南渡之始其綴述見聞網羅散軼良有足多不僅僅談藝而已又吾鄉先逹忠義世家固不得而泯也輒并及之安定胡應麟題
+  hash: sha256:9be68c820febdd8230eb1050a13a8856866ea69ae72d7cc0f701c17b01b697a0
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4i0022_WYG_003-1a, image: WYG1479/WYG1479-0077c.png}
+metadata:
+  title: 庚溪詩話
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-25 00:44:52.459684'
+  juan_title: 後序
+  source:
+    repository: kanripo
+    path: KR4i0022/KR4i0022_003.txt
+hash: sha256:a9f0d28a0f727d37dfa4359022488be6921ab5075079af1f40b6b6342152ee62
